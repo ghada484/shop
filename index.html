@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- google fonts -->
+
+
+    <!-- wow css -->
+     <link rel="stylesheet" href="css/animate.css">
+    <!-- animate css -->
+     <link rel="stylesheet" href="css/animate.min.css">
+    <!-- fontawesome css -->
+     <link rel="stylesheet" href="css/all.css">
+
+    <!-- bootstrap css -->
+     <link rel="stylesheet" href="css/bootstrap.min.css">
+       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- mdbootstrap css -->
+     <link rel="stylesheet" href="css/mdb.min.css">
+    <!-- style.css -->
+     <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+  <!-- Top Header with Search -->
+<div class="bg-white border-bottom py-3 ">
+  <div class="container d-flex align-items-center justify-content-between">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold fs-3 text-dark" href="#"><img src="images/logo.png" width="150" alt=""></a>
+
+    <!-- Search Form -->
+    <form class="d-flex flex-grow-1 mx-4" style="max-width: 600px;">
+      <select class="form-select w-auto me-2">
+        <option>All Categories</option>
+        <option>Electronics</option>
+        <option>Fashion</option>
+        <option>Home & Decor</option>
+      </select>
+      <input class="form-control" type="search" placeholder="Search for products">
+      <button class="btn btn-dark ms-2"><i class="fab fa-sistrix"></i></button>
+    </form>
+
+    <div class="header-options">
+  <!-- Language Dropdown -->
+  <div class="dropdown">
+    <img src="images/english.png" alt="">
+    <button class="dropbtn Eng">
+       English <i class="fas fa-sort-down fs-6"></i>
+    </button>
+    <div class="dropdown-content">
+      <a href="#"><img src="images/espanol.png" alt=""> Español</a>
+      <a href="#"><img src="images/francais.png" alt=""> Français</a>
+      <a href="#"><img src="images/portugues.png" alt=""> Português</a>
+    </div>
+  </div>
+</div>
+
+
+    <!-- Icons -->
+    <div class="d-flex align-items-center">
+      <a href="#" class="btn btn-link text-dark fs-5 me-2"><i class="far fa-user"></i></a>
+      <a href="#" class="btn btn-link text-dark fs-5 me-2"><i class="far fa-heart"></i></a>
+      <a href="#" class="btn btn-link text-dark fs-5 position-relative">
+        <i class="fas fa-cart-plus fs-3"></i>
+        <span class="position-absolute top-0 start-90 translate-middle badge rounded-pill bg-danger">0</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+  <div class="container">
+
+    <!-- Shop by Categories Button -->
+    <div class="dropdown me-4 main">
+      <button class="btn btn-dark dropdown-toggle cat" onclick="openSidebar()" type="button" id="categoriesDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+        <i class="bi bi-list"></i> Shop by Categories
+      </button>
+      <div id="mySidebar" class="sidebar">
+        <span class="closebtn" onclick="closeSidebar()">×</span>
+        <a href="#">Fashion</a>
+        <a href="#">Phone & Tablet</a>
+        <a href="#">Laptop & Computer</a>
+        <a href="#">TV, Audio – Video</a>
+        <a href="#">Camera & Photo</a>
+        <a href="#">Home & Decor</a>
+        <a href="#">Beauty & Health</a>
+        <a href="#">Game Accessories</a>
+        <a href="#">Autopart</a>
+</div>
+<script>
+function openSidebar() {
+  document.getElementById("mySidebar").style.width = "300px"; // حجم القائمة
+}
+
+function closeSidebar() {
+  document.getElementById("mySidebar").style.width = "0";
+}
+</script>
+
+    </div>
+
+    <!-- Navbar Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Main Menu -->
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+        <!-- Homepages Dropdown -->
+
+        <div class="nav-item dropdown position-static">
+      <a class="nav-link dropdown-toggle fw-bold" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Homepages
+      </a>
+
+      <div class="dropdown-menu w-100 mt-0 border-0 rounded-0 shadow" aria-labelledby="homeDropdown">
+        <div class="container py-4">
+          <div class="row text-center">
+            <div class="col-md-3">
+              <img src="images/mega-home-1.jpg" class="img-fluid mb-2" alt="">
+            </div>
+            <div class="col-md-3">
+              <img src="images/mega-home-2.jpg" class="img-fluid mb-2" alt="">
+            </div>
+            <div class="col-md-3">
+              <img src="images/mega-home-3.jpg" class="img-fluid mb-2" alt="">
+            </div>
+            <div class="col-md-3">
+              <img src="images/mega-home-4.jpg" class="img-fluid mb-2" alt="">
+            </div>
+            <div class="col-md-3">
+              <img src="images/mega-home-5.jpg" class="img-fluid mb-2" alt="">
+            </div>
+            <div class="col-md-3">
+              <img src="images/mega-home-6.jpg" class="img-fluid mb-2" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+        <li class="nav-item"><a class="nav-link" href="#">Categories</a></li>
+
+        <!-- Products Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="productDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Products
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="productDropdown">
+            <li><a class="dropdown-item" href="#">simple product</a></li>
+            <li><a class="dropdown-item" href="#">group product</a></li>
+            <li><a class="dropdown-item" href="#">External product</a></li>
+            <li><a class="dropdown-item" href="#">flash sale</a></li>
+            <li><a class="dropdown-item" href="#">summary scrolling</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="#">Pages</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+  <!-- Best Discount Button -->
+    <a href="#" class="btn btn-outline-dark fw-bold dis">Best Discount</a>
+</nav>
+
+
+
+    
+
+  </div>
+</nav>
+
+<!-- Home -->
+    <div class="container my-5">
+  <div class="row">
+    <div class="buttons my-5 ">
+      <button class="btn ms-5 ">Autoport</button>
+      <button class="btn">Beauty&Health</button>
+      <button class="btn">Electonic</button>
+      <button class="btn">Fashion</button>
+      <button class="btn">Game Accessories</button>
+      <button class="btn">Home & Decore</button>
+      <button class="btn">Laptop & Computer</button>
+
+    </div>
+    <!--Left Side Filters -->
+     <div class="col-md-3">
+      <div class="filter-box">
+        <h5>Colors</h5>
+
+         <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:white;"></span>
+    <label class="form-check-label ms-2">White (34)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:black;"></span>
+    <label class="form-check-label ms-2">Black (41)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:red;"></span>
+    <label class="form-check-label ms-2">Red (15)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:blue;"></span>
+    <label class="form-check-label ms-2">Blue (22)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:green;"></span>
+    <label class="form-check-label ms-2">Green (18)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:orange;"></span>
+    <label class="form-check-label ms-2">Orange (12)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:yellow;"></span>
+    <label class="form-check-label ms-2">Yellow (9)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:purple;"></span>
+    <label class="form-check-label ms-2">Purple (7)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:pink;"></span>
+    <label class="form-check-label ms-2">Pink (11)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:gray;"></span>
+    <label class="form-check-label ms-2">Gray (19)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:brown;"></span>
+    <label class="form-check-label ms-2">Brown (8)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:teal;"></span>
+    <label class="form-check-label ms-2">Teal (6)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:navy;"></span>
+    <label class="form-check-label ms-2">Navy (13)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:gold;"></span>
+    <label class="form-check-label ms-2">Gold (5)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:silver;"></span>
+    <label class="form-check-label ms-2">Silver (14)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:lime;"></span>
+    <label class="form-check-label ms-2">Lime (4)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center mb-2">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:maroon;"></span>
+    <label class="form-check-label ms-2">Maroon (3)</label>
+  </div>
+
+  <div class="form-check d-flex align-items-center">
+    <input class="form-check-input me-2" type="checkbox" value="">
+    <span class="color-circle" style="background:cyan;"></span>
+    <label class="form-check-label ms-2">Cyan (10)</label>
+  </div>
+  <div class="p-3 border">
+  <h5 class="fw-bold mb-3">Filter By Size</h5>
+
+  <div class="form-check mb-2">
+    <input class="form-check-input" type="checkbox" value="">
+    <label class="form-check-label">XS (12)</label>
+  </div>
+
+  <div class="form-check mb-2">
+    <input class="form-check-input" type="checkbox" value="">
+    <label class="form-check-label">S (25)</label>
+  </div>
+
+  <div class="form-check mb-2">
+    <input class="form-check-input" type="checkbox" value="">
+    <label class="form-check-label">M (38)</label>
+  </div>
+
+  <div class="form-check mb-2">
+    <input class="form-check-input" type="checkbox" value="">
+    <label class="form-check-label">L (40)</label>
+  </div>
+
+  <div class="form-check mb-2">
+    <input class="form-check-input" type="checkbox" value="">
+    <label class="form-check-label">XL (32)</label>
+  </div>
+
+  <div class="form-check mb-2">
+    <input class="form-check-input" type="checkbox" value="">
+    <label class="form-check-label">XXL (18)</label>
+  </div>
+
+  <div class="form-check mb-2">
+    <input class="form-check-input" type="checkbox" value="">
+    <label class="form-check-label">3XL (9)</label>
+  </div>
+
+  <div class="form-check">
+    <input class="form-check-input" type="checkbox" value="">
+    <label class="form-check-label">4XL (5)</label>
+  </div>
+</div>
+
+  <div class="p-3 border">
+  <!-- Storage Capacity -->
+  <h5 class="fw-bold mb-3">Storage Capacity</h5>
+  <div class="form-check mb-2">
+    <input class="form-check-input" type="checkbox">
+    <label class="form-check-label">32 GB (20)</label>
+  </div>
+  <div class="form-check mb-2">
+    <input class="form-check-input" type="checkbox">
+    <label class="form-check-label">64 GB (15)</label>
+  </div>
+  <div class="form-check mb-2">
+    <input class="form-check-input" type="checkbox">
+    <label class="form-check-label">128 GB (10)</label>
+  </div>
+  <div class="form-check">
+    <input class="form-check-input" type="checkbox">
+    <label class="form-check-label">256 GB (6)</label>
+  </div>
+
+  <!-- Rating -->
+  <h5 class="fw-bold mb-3 mt-4">Rating</h5>
+  <div class="form-check mb-2">
+    <input class="form-check-input" type="checkbox">
+    <label class="form-check-label">★★★★★ (50)</label>
+  </div>
+  <div class="form-check mb-2">
+    <input class="form-check-input" type="checkbox">
+    <label class="form-check-label">★★★★☆ (30)</label>
+  </div>
+  <div class="form-check mb-2">
+    <input class="form-check-input" type="checkbox">
+    <label class="form-check-label">★★★☆☆ (20)</label>
+  </div>
+  <div class="form-check">
+    <input class="form-check-input" type="checkbox">
+    <label class="form-check-label">★★☆☆☆ (10)</label>
+  </div>
+</div>
+</div>
+      </div>
+
+      
+
+
+  <div class="col-md-9">
+      <div class="row gy-0 gx-0">
+        
+        <!-- Example Product -->
+        <div class="col-md-3">
+          <div class="product-card">
+            <span class="badge bg-danger badge-custom">HOT</span>
+            <img src="images/fashion-5-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">Nike Air Unisex System men <br> Sneaker Shoes</h6>
+            <p class="text-black">$148</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/electronic-30-5-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">ِApple MacBook Air With Apple  <br>, 13.3 inch , 8GB RAM</h6>
+            <p class="text-black">$572</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/cosmetics-34-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">KUORA Tinted Facial Sunscreen <br>SPF 50+ </h6>
+            <p class="text-muted">$14</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <span class="badge bg-danger badge-custom">-35%</span>
+            <img src="images/electronic-30-6-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">Laptop Asus Vivobook i5 1355U <br>8GB RAM,512GB SSD Design</h6>
+            <span class="text-black">$999</span><del>$1,536</del>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/fashion-9-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">100% UV Protected Sunglasses <br> For Men </h6>
+            <p class="text-black">$123</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/fashion-6-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">LV Women Leather Accent <br> Denim Mini Skirt </h6>
+            <p class="text-black">$1,390</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/fashion-16-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">A Diffrent Christomas Knit <br>Holiday Switter </h6>
+            <p class="text-black">$50–$65</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/electronic-1-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">MacBook Air With M3 Chip , 16GB <br>, 1TB SSD </h6>
+            <p class="text-muted">$1,399</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <span class="badge bg-danger badge-custom">-6%</span>
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <img src="images/electronic-14-2-300x300.jpg" alt="Product">
+            <h6 class="mt-2">Apple Watch Series 9 GBS <br>45mm , Aluminium  </h6>
+            <p class="text-black">$890</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <span class="badge bg-danger badge-custom">HOT</span>
+            <img src="images/furniture-7-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">Milo Prass And Black Metal <br> Lamp Q 18cm x 30cm</h6>
+            <p class="text-black">$82</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <span class="badge bg-danger badge-custom">HOT</span>
+            <img src="images/11-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">Ipad Mini 6 A15 Chip 8.3, <br> Inch, Wi-fi ,64GB </h6>
+            <p class="text-black">$450–$650</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/fashion-1-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">Winter Ne Jacket Loose Retro <br> American Campus </h6>
+            <p class="text-black">$160</p>
+          </div>
+        </div>
+
+
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/furniture-14-300x300 (1).jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">Light Luxary UrbanLeather <br>Long Chair Home Living  </h6>
+            <p class="text-black">$179</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <span class="badge bg-danger badge-custom">HOT</span>
+            <img src="images/fashion-3-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">Winter Hats with Top Ball  <br> Custom Design </h6>
+            <p class="text-black">$17</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/fashion-2-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">LV Red Taurilon Leather <br> Capucines Leather Design</h6>
+            <p class="text-black">$184</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/electronic-19-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">new York Yunkees MEP leegue <br> essential T-shirt</h6>
+            <p class="text-black">$59–$63</p>
+          </div>
+        </div>
+
+
+        <div class="col-md-3">
+          <div class="product-card">
+            <span class="badge bg-danger badge-custom">-8%</span>
+            <img src="images/automotive-11-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">Tools 34 Low Profile Hydrollic <br> Trolley</h6>
+            <p class="text-black">$767</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/furniture-17-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">Howard Chandelier Six Long <br> Arms Gun-metal</h6>
+            <p class="text-black">$745</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/electronic-51-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">Oppo A79 Pro GB-6000<br>
+            Battery , 8GBRam , 128GB  </h6>
+            <p class="text-black">$314</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <span class="badge bg-danger badge-custom">-33%</span>
+            <img src="images/furniture-6-300x300 (1).jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">14-inch Fashion Simpilicity <br> Quality Wall Clock , Home Decor</h6>
+            <span class="text-black">$50</span>
+          </div>
+        </div>
+        
+        <div class="col-md-3">
+          <div class="product-card">
+            <span class="badge bg-danger badge-custom">-35%</span>
+            <img src="images/furniture-14-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">Gaming Chair , Ergonomic <br> Computer Office Desk</h6>
+            <p class="text-black">$129</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/fashion-4-300x300-1-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">Mens Winter Jacket Collar <br> Warm Cotton , Coat </h6>
+            <p class="text-black">$115</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/fashion-14-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">Block Velvet Bow Trim Long <br> Sleeve Womens Dresses</h6>
+            <p class="text-black">$1,250</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <span class="badge bg-danger badge-custom">-37%</span>
+            <img src="images/cosmetics-33-300x300.jpg" alt="Product">
+            <div class="overlay-icons">
+        <a href="#"><i class="bi bi-heart"></i></a>
+        <a href="#"><i class="bi bi-arrow-left-right"></i></a>
+        <a href="#"><i class="bi bi-cart"></i></a>
+      </div>
+            <h6 class="mt-2">Translicent Compact <br> Powder -03 Medium 0.22 oz</h6>
+            <p class="text-black">$9</p>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+      </div>
+    </div>
+
+ 
+
+    <!-- Right Side Products -->
+    
+
+  </div>
+</div>
+
+
+<!-- Footer -->
+<footer class="footer bg-dark text-light pt-5 position-relative">
+  <div class="container-fluid mx-2">
+    <div class="row gy-4">
+      <!-- About -->
+      <div class="col-md-2">
+        <h5 class=""><img src="images/logo-300x95.png" width="100" class="" alt=""></h5>
+        <i class="far fa-map"></i>
+        <span class="text-secondary">
+         29 SE 2nd Ave, Miami Florida 33131, United States
+        </span><br>
+        <i class="fas fa-envelope"></i>
+        <a href="#" class="text-secondary">info@example.com</a>
+        <a href="#" class="text-white">(+92) 3942 7879</a>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2">
+        <h5 class="fw-bold mb-3">SHOPPING</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">wishlist</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Shop by Brand</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Offers</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Track order</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Size Guide</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-md-2">
+        <h5 class="fw-bold mb-3">INFOMATION</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Track order</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Shipping&Returns</a></li>
+          <li><a href="#" class="text-white text-decoration-none">About Us</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Help</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Gift Cards</a></li>
+        </ul>
+      </div>
+      <!--  -->
+      <div class="col-md-2">
+        <h5 class="fw-bold mb-3">ACCOUNT</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Cart</a></li>
+          <li><a href="#" class="text-white text-decoration-none">My Account</a></li>
+          <li><a href="#" class="text-white text-decoration-none">My Orders</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Wishlist</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Affillite Program</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-md-4">
+        <h5 class="fw-bold mb-3">Let’s keep in touch</h5>
+        <form class="">
+          <input type="email" class="form-control me-2 bg-transparent border border-1 border-secondary" placeholder="Enter your email address"><br>
+          <div class="foot-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+        </form>
+      </div>
+    </div>
+    <hr class="border-secondary my-4">
+    <div class="footer-feedback container d-flex">
+        <div class="imo first d-flex">
+            <div class="fo-icon">
+                <i class="fas fa-phone-volume text-white"></i>
+            </div>
+            <div class="foot-info">
+               <h2 class="fs-5">Didn't find what you were looking for?</h2> 
+               <a href="#" class="text-white">Contact us</a>
+            </div>
+        </div>
+        <div class="imo imoj d-flex">
+            <div class="fo-icon">
+                <i class="fas fa-user-plus text-white"></i>
+            </div>
+            <div class="foot-info">
+               <h2 class="fs-5">How can we help you today?</h2> 
+               <a href="#" class="text-white">Help Center</a>
+            </div>
+        </div>
+        <div class="imo imoo d-flex">
+            <div class="foo-icon">
+                <i class="fab fa-gg-circle text-white"></i>
+            </div>
+            <div class="foot-info">
+               <h2 class="fs-5">We’d love to hear what you think!</h2> 
+               <a href="#" class="text-white">Give Feedback</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Footer -->
+    <div class="text-center text-white small mt-5">
+      © 2025 Your Company. All rights reserved.
+    </div>
+    <div class="left-foot fs-3 ">
+      <i class="fab fa-cc-paypal"></i>
+      <i class="fab fa-apple-pay"></i>
+      <i class="fab fa-cc-visa"></i>
+      <i class="fab fa-cc-discover"></i>
+      <i class="fab fa-cc-jcb"></i>
+      <i class="fab fa-cc-amazon-pay"></i>
+      <i class="fab fa-cc-amex"></i>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    
+<!-- fontawesome js -->
+<script src="js/all.min.js"></script>
+<!-- wow js -->
+<script src="js/wow.min.js"></script>
+<script>
+   new WOW().init();
+</script>
+<!-- wow js -->
+<!-- jquery js -->
+ <script src="js/jquery.slim.min.js"></script>
+<!-- popper js -->
+ <script src="js/popper.min.js"></script>
+ 
+<!-- bootstrap js -->
+ <script src="js/bootstrap.min.js"></script>
+<!-- mdbootsrtap js -->
+ <script src="js/mdb.min.js"></script>
+<!-- main js -->
+ <script src="js/main.js"></script>
+
+
+</body>
+</html>

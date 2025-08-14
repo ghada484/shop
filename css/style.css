@@ -1,0 +1,272 @@
+/*@import url('https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap');*/
+.bg-white.border-bottom.py-3 {
+    position: fixed;       
+    top: 0;           
+    left: 0;
+    width: 100%;           
+    z-index: 1000;         
+}
+
+body {
+  padding-top: 80px;      
+}
+  .header-options {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  background-color: transparent;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 150px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  z-index: 1;
+  border-radius: 5px;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.buttons button{
+  background-color: #d4d3d3;
+}
+.buttons button:hover{
+  outline: 1px solid gray;
+}
+.product-card {
+      border: 1px solid #ddd;
+      padding: 15px;
+      text-align: center;
+      position: relative;
+      background: #fff;
+      height: 350px;
+    }
+    .product-card img {
+      max-width: 100%;
+      height: auto;
+    }
+    .badge-custom {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+    }
+    .filter-box {
+      border: 1px solid #ddd;
+      padding: 15px;
+      background: #fff;
+      margin-bottom: 20px;
+    }
+.overlay-icons {
+  position: absolute;
+  top: 120%;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  opacity: 0;
+  transition: all 0.5s ease; 
+}
+
+.overlay-icons a {
+  width: 35px;
+  height: 35px;
+  background: #d4d3d3;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.overlay-icons a:hover {
+  transform: scale(1.1);
+}
+
+.product-card:hover .overlay-icons {
+  top: 10px; 
+  opacity: 1; 
+}
+
+.footer a:hover {
+  color: #0d6efd !important;
+}
+.footer .bi {
+  font-size: 1.2rem;
+}
+.foot-icons a{
+    color: #fff;
+    margin-top: 50px;
+}
+.footer-feedback{
+    border: 1px solid rgb(196, 189, 189);
+    border-radius: 10px;
+    padding: 15px 40px;
+    
+    position: relative;
+}
+.imo{
+    position: relative;
+    width: calc((100%/3));
+}
+ 
+.fo-icon{
+    position: absolute;
+    top: 5%;
+    left: -6%;
+}
+.first{
+    margin-left: 20px;
+}
+
+.imoj{
+    margin-left: 50px;
+}
+.left-foot{
+    margin-left: 75%;
+}
+.dis{
+    margin-right: 50px;
+}
+.main{
+    margin-left: 95px;
+}
+.cat{
+    margin-right: 70px;
+}
+
+
+ .btn-categories {
+    background: black;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+
+  
+
+.foot-info a:hover{
+    color: red;
+    text-decoration: underline;
+}
+
+
+
+
+.color-circle {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+}
+
+
+  .sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: white;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.3);
+    overflow-x: hidden;
+    transition: 0.3s;
+    padding-top: 60px;
+    z-index: 1000;
+  }
+
+  .sidebar a {
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 18px;
+    color: black;
+    display: block;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .sidebar a:hover {
+    background: #f4f4f4;
+  }
+
+  .closebtn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 30px;
+    cursor: pointer;
+  }
+  .header-options {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  background-color: transparent;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 150px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  z-index: 1;
+  border-radius: 5px;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
